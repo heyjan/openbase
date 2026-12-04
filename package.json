@@ -22,8 +22,8 @@
   "dependencies": {
     "@ai-sdk/vue": "^4.0.155",
     "@lucide/vue": "^1.64.0",
+    "@nuxt/fonts": "^0.14.0",
     "@nuxt/ui": "^4.12.0",
-    "@nuxtjs/google-fonts": "^3.2.0",
     "@nuxtjs/mdc": "^0.23.2",
     "ai": "^7.0.155",
     "bcryptjs": "^3.0.3",
@@ -37,7 +37,7 @@
     "mongodb": "^7.7.0",
     "mysql2": "^3.24.6",
     "nodemailer": "^10.2.1",
-    "nuxt": "^4.6.3",
+    "nuxt": "^4.6.4",
     "pg": "^8.23.1",
     "vue": "^3.5.44",
     "vue-echarts": "^8.3.2"
