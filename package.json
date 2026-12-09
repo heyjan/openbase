@@ -11,6 +11,7 @@
     "build:profile": "nuxt build --profile",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
+    "lint": "oxlint .",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "prepare": "husky",
@@ -46,6 +47,7 @@
     "@playwright/test": "^1.64.1",
     "@tailwindcss/vite": "^4.3.3",
     "husky": "^9.1.7",
+    "oxlint": "^1.97.0",
     "tailwindcss": "^4.3.3"
   }
 }
