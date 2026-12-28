@@ -223,7 +223,7 @@ importers:
         version: 6.1.0
       gridstack:
         specifier: ^14.0.0
-        version: 14.1.1
+        version: 14.1.2
       html2canvas:
         specifier: ^1.4.1
         version: 1.4.1
@@ -3216,8 +3216,8 @@ packages:
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
 
-  gridstack@14.1.1:
-    resolution: {integrity: sha512-7oxosr/htheY2QCgONtyMt/lQAS0z/34aQpib7X/VEDTWsINIiJQ/aI7+yVAvoW1GI7BhRBlbo/gXlXhLM/LOg==}
+  gridstack@14.1.2:
+    resolution: {integrity: sha512-kOFAayEKX77ogBPUmDwdoYeAb57f/Ma+8C4U6zUu8XCEWV53Ow759HR3aIcK6yQE41R5xMs3oMdcEhdEdAQcQA==}
 
   gzip-size@7.0.0:
     resolution: {integrity: sha512-O1Ld7Dr+nqPnmGpdhzLmMTQ4vAsD+rHwMm1NLUmoUFFymBOMKxCCrtDxqdBRYXdeEPEi3SyoR4TizJLQrnKBNA==}
@@ -8543,7 +8543,7 @@ snapshots:
 
   graceful-fs@4.2.11: {}
 
-  gridstack@14.1.1: {}
+  gridstack@14.1.2: {}
 
   gzip-size@7.0.0:
     dependencies:
