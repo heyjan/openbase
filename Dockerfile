@@ -1,5 +1,5 @@
 # Track the latest Node 24 release. Build with --pull to refresh this tag.
-FROM node:24-slim AS base
+FROM node:26-slim AS base
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates openssl \
     && rm -rf /var/lib/apt/lists/*
