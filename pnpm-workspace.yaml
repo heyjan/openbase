@@ -10,5 +10,7 @@ allowBuilds:
 # Keep fontless on its declared esbuild range until @nuxt/ui upgrades @nuxt/fonts.
 overrides:
   'duckdb>node-gyp': ^13.1.0
+# Match Renovate's three-day cooldown for direct and transitive npm packages.
+minimumReleaseAge: 4320
 minimumReleaseAgeExclude:
   - '@lucide/vue@1.64.0'
